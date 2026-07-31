@@ -1,0 +1,260 @@
+{
+  "note": "A fabricated week with fragmentation defects planted in it, so the first run shows what a real finding looks like. Monday is shattered into 15-minute gaps; Tuesday is fragmented by recurring series; Wednesday has one meeting splitting a clear morning; a 14:30-16:00 window sits open on several days. All addresses use the reserved .example / .test domains.",
+  "events": [
+    {
+      "id": "cd-mon-1",
+      "subject": "Team standup",
+      "start": { "dateTime": "2026-08-03T09:00:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-03T09:50:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "organizer": { "emailAddress": { "address": "lead@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-mon-2",
+      "subject": "Bug triage",
+      "start": { "dateTime": "2026-08-03T10:05:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-03T10:55:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "organizer": { "emailAddress": { "address": "qa@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-mon-3",
+      "subject": "Roadmap sync",
+      "start": { "dateTime": "2026-08-03T11:10:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-03T12:00:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "organizer": { "emailAddress": { "address": "pm@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-mon-4",
+      "subject": "Lunch and learn",
+      "start": { "dateTime": "2026-08-03T12:15:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-03T13:05:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "organizer": { "emailAddress": { "address": "culture@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-mon-5",
+      "subject": "Design critique",
+      "start": { "dateTime": "2026-08-03T13:20:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-03T14:10:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "organizer": { "emailAddress": { "address": "design@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-mon-6",
+      "subject": "Incident review",
+      "start": { "dateTime": "2026-08-03T14:25:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-03T15:15:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "organizer": { "emailAddress": { "address": "sre@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-mon-7",
+      "subject": "Vendor demo",
+      "start": { "dateTime": "2026-08-03T15:30:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-03T16:20:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "organizer": { "emailAddress": { "address": "sales@vendor.example" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-mon-8",
+      "subject": "End of day wrap",
+      "start": { "dateTime": "2026-08-03T16:35:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-03T17:00:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "organizer": { "emailAddress": { "address": "me@example.test" } },
+      "isOrganizer": true,
+      "responseStatus": { "response": "organizer" },
+      "attendees": []
+    },
+
+    {
+      "id": "cd-tue-standup",
+      "subject": "Daily standup",
+      "start": { "dateTime": "2026-08-04T09:00:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-04T09:30:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "seriesMasterId": "series-standup",
+      "organizer": { "emailAddress": { "address": "lead@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-tue-teamsync",
+      "subject": "Team sync",
+      "start": { "dateTime": "2026-08-04T10:00:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-04T11:00:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "seriesMasterId": "series-teamsync",
+      "organizer": { "emailAddress": { "address": "lead@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-tue-metrics",
+      "subject": "Metrics review",
+      "start": { "dateTime": "2026-08-04T11:30:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-04T12:00:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "seriesMasterId": "series-metrics",
+      "organizer": { "emailAddress": { "address": "data@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-tue-oneonone",
+      "subject": "1:1 with manager",
+      "start": { "dateTime": "2026-08-04T13:00:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-04T14:00:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "seriesMasterId": "series-oneonone",
+      "organizer": { "emailAddress": { "address": "manager@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-tue-project",
+      "subject": "Project sync",
+      "start": { "dateTime": "2026-08-04T14:30:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-04T15:30:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "seriesMasterId": "series-project",
+      "organizer": { "emailAddress": { "address": "pm@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-tue-eod",
+      "subject": "EOD check-in",
+      "start": { "dateTime": "2026-08-04T16:00:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-04T16:30:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "seriesMasterId": "series-eod",
+      "organizer": { "emailAddress": { "address": "lead@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+
+    {
+      "id": "cd-wed-splitter",
+      "subject": "Vendor negotiation",
+      "start": { "dateTime": "2026-08-05T10:20:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-05T11:40:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "organizer": { "emailAddress": { "address": "procurement@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-wed-unanswered",
+      "subject": "Budget planning - please confirm",
+      "start": { "dateTime": "2026-08-05T13:00:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-05T14:30:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "organizer": { "emailAddress": { "address": "finance@example.test" } },
+      "responseStatus": { "response": "notResponded" },
+      "attendees": [
+        { "emailAddress": { "address": "finance@example.test" }, "type": "required", "status": { "response": "accepted" } },
+        { "emailAddress": { "address": "me@example.test" }, "type": "required", "status": { "response": "notResponded" } }
+      ]
+    },
+
+    {
+      "id": "cd-thu-1",
+      "subject": "Design review",
+      "start": { "dateTime": "2026-08-06T09:30:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-06T10:30:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "organizer": { "emailAddress": { "address": "design@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-thu-2",
+      "subject": "Product sync",
+      "start": { "dateTime": "2026-08-06T11:00:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-06T12:00:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "organizer": { "emailAddress": { "address": "pm@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-thu-3",
+      "subject": "Customer interview",
+      "start": { "dateTime": "2026-08-06T13:00:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-06T14:00:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "organizer": { "emailAddress": { "address": "research@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-thu-4",
+      "subject": "Wrap-up",
+      "start": { "dateTime": "2026-08-06T16:00:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-06T16:30:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "organizer": { "emailAddress": { "address": "me@example.test" } },
+      "isOrganizer": true,
+      "responseStatus": { "response": "organizer" },
+      "attendees": []
+    },
+
+    {
+      "id": "cd-fri-1",
+      "subject": "Sprint planning",
+      "start": { "dateTime": "2026-08-07T09:00:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-07T10:00:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "organizer": { "emailAddress": { "address": "pm@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-fri-2",
+      "subject": "Design sync",
+      "start": { "dateTime": "2026-08-07T11:00:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-07T12:00:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "organizer": { "emailAddress": { "address": "design@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-fri-3",
+      "subject": "Ops review",
+      "start": { "dateTime": "2026-08-07T13:30:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-07T14:30:00", "timeZone": "UTC" },
+      "showAs": "busy",
+      "organizer": { "emailAddress": { "address": "ops@example.test" } },
+      "responseStatus": { "response": "accepted" },
+      "attendees": []
+    },
+    {
+      "id": "cd-fri-tentative",
+      "subject": "Maybe: team social",
+      "start": { "dateTime": "2026-08-07T16:00:00", "timeZone": "UTC" },
+      "end": { "dateTime": "2026-08-07T16:30:00", "timeZone": "UTC" },
+      "showAs": "tentative",
+      "organizer": { "emailAddress": { "address": "culture@example.test" } },
+      "responseStatus": { "response": "tentativelyAccepted" },
+      "attendees": []
+    }
+  ]
+}

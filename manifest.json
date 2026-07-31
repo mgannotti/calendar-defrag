@@ -1,0 +1,33 @@
+{
+  "cloud_writes": false,
+  "description": "Find the days broken into unusable fragments and propose a consolidated shape.",
+  "distribution": "standalone",
+  "engine": "scripts/calendar_defrag.py",
+  "entrypoint": "SKILL.md",
+  "exit_codes": {
+    "0": "pass",
+    "1": "review",
+    "2": "block",
+    "3": "evidence error"
+  },
+  "input": "An exported calendar (JSON) covering the days to examine.",
+  "name": "calendar-defrag",
+  "network_required": false,
+  "outputs": [
+    "calendar-defrag.json",
+    "calendar-defrag.md",
+    "calendar-defrag.html"
+  ],
+  "runtime": {
+    "python": ">=3.10",
+    "third_party_packages": []
+  },
+  "schemas": {
+    "output": "references/report-schema.json"
+  },
+  "sends_messages": false,
+  "source_pack": "scout-calendarops-kit",
+  "template": "templates/week.example.json",
+  "tests": "tests/test_calendar_defrag.py",
+  "version": "1.0.0"
+}
